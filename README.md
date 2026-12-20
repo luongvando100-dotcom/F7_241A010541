@@ -13,7 +13,8 @@ liệu và `shared_preferences` để lưu thiết lập.
 
 ## Chạy ứng dụng
 
-Cần cài Flutter SDK (3.35 trở lên) và Android SDK.
+Cần cài Flutter SDK (3.35 trở lên) và SDK phù hợp với nền tảng cần chạy.
+SQLite dùng backend native trên Android/iOS và FFI trên Windows/Linux/macOS.
 
 ```shell
 flutter pub get
